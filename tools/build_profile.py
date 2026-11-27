@@ -67,8 +67,12 @@ STEPS = [
 
 THEMES = {
     # t0/t1/t2: the robot's three flat tones (lit top, left faces, right faces)
-    "dark": dict(bg="#151515", ink="#FFFFFF", mute="#A09F9E", line="#2A2A29",
-                 t0="#2C2C2B", t1="#212121", t2="#1A1A1A", shadow="#0E0E0E", grid=".2"),
+    # dark: GitHub's own dark-theme tokens, so the card disappears into the README box:
+    # bgColor-default, fgColor-default, fgColor-muted, borderColor-muted (#3d444db3
+    # flattened onto the background), the neutral steps of control/button fills for
+    # the tones, and bgColor-inset for the shadow
+    "dark": dict(bg="#0D1117", ink="#F0F6FC", mute="#9198A1", line="#2F353D",
+                 t0="#2A313C", t1="#212830", t2="#151B23", shadow="#010409", grid=".2"),
     "light": dict(bg="#F1F0EC", ink="#111111", mute="#6B6A66", line="#DCDBD6",
                   t0="#FFFFFF", t1="#F3F2EE", t2="#E1E0DB", shadow="#E3E2DD", grid=".18"),
 }
